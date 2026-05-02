@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us | WanderWorld</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap"
+        rel="stylesheet" />
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="nav-brand">✈ WanderWorld</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html" class="active">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+        <div class="nav-search">
+            <input type="text" id="searchInput" placeholder="Search beaches, temples, countries..." />
+            <button id="searchBtn" onclick="searchRecommendations()">Search</button>
+            <button id="clearBtn" onclick="clearResults()">Clear</button>
+        </div>
+    </nav>
+
+    <section class="page-hero about-hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>About WanderWorld</h1>
+            <p>Passionate travelers helping you explore the world.</p>
+        </div>
+    </section>
+
+    <section class="about-section">
+        <div class="about-container">
+            <div class="about-text">
+                <h2>Our Story</h2>
+                <p>Founded in 2020, WanderWorld was born from a simple belief: that travel transforms lives. Our team of
+                    explorers, writers, and photographers are dedicated to bringing you the most honest and inspiring
+                    travel recommendations on the planet.</p>
+                <p>From hidden beaches to iconic temples, we've visited over 80 countries to bring you first-hand
+                    insights and breathtaking imagery.</p>
+
+                <h2>Our Mission</h2>
+                <p>To make world-class travel accessible to everyone by providing curated, trustworthy, and beautifully
+                    presented destination guides.</p>
+            </div>
+
+            <div class="team-section">
+                <h2>Meet the Team</h2>
+                <div class="team-grid">
+                    <div class="team-card">
+                        <img src="https://i.pravatar.cc/150?img=32" alt="Team Member" />
+                        <h3>Sara Malik</h3>
+                        <p>Founder & Lead Explorer</p>
+                        <small>Sara has visited 60+ countries and specializes in Southeast Asian destinations.</small>
+                    </div>
+                    <div class="team-card">
+                        <img src="https://i.pravatar.cc/150?img=11" alt="Team Member" />
+                        <h3>James Okafor</h3>
+                        <p>Content Director</p>
+                        <small>James manages our editorial team and ensures every recommendation is authentic.</small>
+                    </div>
+                    <div class="team-card">
+                        <img src="https://i.pravatar.cc/150?img=47" alt="Team Member" />
+                        <h3>Priya Nair</h3>
+                        <p>Photography Lead</p>
+                        <small>Priya's stunning photographs bring every destination to life on our platform.</small>
+                    </div>
+                </div>
+
+                <div class="guidelines">
+                    <h2>Team Guidelines</h2>
+                    <ul>
+                        <li>✅ Always visit destinations in person before recommending them.</li>
+                        <li>✅ Provide at least 2 high-quality images per destination.</li>
+                        <li>✅ Include local tips, best travel seasons, and cultural notes.</li>
+                        <li>✅ Maintain respectful and inclusive language in all content.</li>
+                        <li>✅ Update destination information at least once a year.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>© 2025 WanderWorld. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

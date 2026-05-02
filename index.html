@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Travel Recommendation | Explore the World</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap"
+        rel="stylesheet" />
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <nav class="navbar">
+        <div class="nav-brand">✈ WanderWorld</div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+        <div class="nav-search">
+            <input type="text" id="searchInput" placeholder="Search beaches, temples, countries..." />
+            <button id="searchBtn" onclick="searchRecommendations()">Search</button>
+            <button id="clearBtn" onclick="clearResults()">Clear</button>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Discover Your Next Adventure</h1>
+            <p>Explore breathtaking beaches, ancient temples, and vibrant countries from around the globe.</p>
+            <a href="#results" class="hero-btn">Start Exploring</a>
+        </div>
+    </section>
+
+    <!-- SEARCH RESULTS SECTION -->
+    <section id="results" class="results-section">
+        <div id="resultsContainer" class="results-grid"></div>
+    </section>
+
+    <!-- INTRO SECTION -->
+    <section class="intro-section">
+        <div class="intro-content">
+            <h2>Why Travel With Us?</h2>
+            <p>WanderWorld brings you curated travel experiences — from the white sands of Bora Bora to the ancient
+                temples of Cambodia. We believe every journey changes you.</p>
+            <div class="intro-cards">
+                <div class="intro-card">
+                    <span class="icon">🏖️</span>
+                    <h3>Beaches</h3>
+                    <p>Discover the world's most stunning coastal escapes.</p>
+                </div>
+                <div class="intro-card">
+                    <span class="icon">🛕</span>
+                    <h3>Temples</h3>
+                    <p>Explore sacred and awe-inspiring ancient wonders.</p>
+                </div>
+                <div class="intro-card">
+                    <span class="icon">🌏</span>
+                    <h3>Countries</h3>
+                    <p>Find the best cities and cultures across every continent.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>© 2025 WanderWorld. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

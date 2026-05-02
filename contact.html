@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us | WanderWorld</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap"
+        rel="stylesheet" />
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="nav-brand">✈ WanderWorld</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html" class="active">Contact Us</a></li>
+        </ul>
+        <div class="nav-search">
+            <input type="text" id="searchInput" placeholder="Search beaches, temples, countries..." />
+            <button id="searchBtn" onclick="searchRecommendations()">Search</button>
+            <button id="clearBtn" onclick="clearResults()">Clear</button>
+        </div>
+    </nav>
+
+    <section class="page-hero contact-hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Contact Us</h1>
+            <p>We'd love to hear from you. Reach out anytime!</p>
+        </div>
+    </section>
+
+    <section class="contact-section">
+        <div class="contact-container">
+
+            <div class="contact-info">
+                <h2>Get in Touch</h2>
+                <p>Have a question, a travel tip, or want to collaborate? Drop us a message and we'll get back to you
+                    within 24 hours.</p>
+
+                <div class="info-item">
+                    <span>📍</span>
+                    <div>
+                        <strong>Address</strong>
+                        <p>123 Explorer Lane, Adventure City, AC 45678</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <span>📧</span>
+                    <div>
+                        <strong>Email</strong>
+                        <p>hello@wanderworld.com</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <span>📞</span>
+                    <div>
+                        <strong>Phone</strong>
+                        <p>+1 (800) 123-4567</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <span>🕐</span>
+                    <div>
+                        <strong>Office Hours</strong>
+                        <p>Mon–Fri, 9:00 AM – 6:00 PM EST</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form-wrapper">
+                <h2>Send Us a Message</h2>
+                <form class="contact-form" onsubmit="handleFormSubmit(event)">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your full name" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="your@email.com" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" placeholder="What's this about?" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Tell us what's on your mind..."
+                            required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Send Message ✈</button>
+                    <div id="formSuccess" class="form-success" style="display:none;">
+                        ✅ Thank you! Your message has been sent successfully.
+                    </div>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>© 2025 WanderWorld. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
